@@ -2,4 +2,4 @@
 
 Sitio web de Panko hecho con HTML, CSS y Bootstrap.
 
-Sitio publicado: https://github.com/juanzapii/Proyecto-Panko-Entrega6.git
+Sitio publicado: https://juanzapii.github.io/Proyecto-Panko-Entrega6/
