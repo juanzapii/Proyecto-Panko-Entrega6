@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Panko</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../styles/style.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar navbar-expand-lg navbar-panko">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="../index.html">
+            <img
+              src="../assets/icons/panko-icon2.png"
+              alt="Logo-Panko"
+              class="logo-panko"
+            />
+          </a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#menuPanko"
+            aria-controls="menuPanko"
+            aria-expanded="false"
+            aria-label="Abrir navegación"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse justify-content-end" id="menuPanko">
+            <ul class="navbar-nav gap-2">
+              <li class="nav-item">
+                <a class="nav-link nav-bar1" href="../index.html">Inicio</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link nav-bar1" href="./menu.html">Menú</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link nav-bar1" href="./nosotros.html"
+                  >Sobre Nosotros</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link nav-bar1" href="./opiniones.html">Reseñas</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link nav-bar1 active" aria-current="page" href="#"
+                  >Contacto</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="main-contacto">
+      <h1 class="titulo">Vení a Panko o escribinos</h1>
+
+      <figure class="img-nosotros sec-foto-contacto">
+        <img
+          src="../assets/img/img-comiendo-combo.jpeg"
+          alt="Mujer comiendo el combo del mediodia"
+        />
+      </figure>
+
+      <section class="bloque-form bloque-contacto sec-form-contacto">
+        <h2>Dejanos tu información a continuación:</h2>
+
+        <form class="form-resena" action="#" method="get">
+          <div class="campo-form">
+            <label for="nombre-contacto">Nombre:</label>
+            <input
+              id="nombre-contacto"
+              type="text"
+              name="nombre"
+              placeholder="Ej. Emilio Rodriguez"
+              required
+            />
+          </div>
+
+          <div class="campo-form">
+            <label for="email-contacto">Email:</label>
+            <input
+              id="email-contacto"
+              type="email"
+              name="email"
+              placeholder="Ej. pankocontacto@gmail.com"
+              required
+            />
+          </div>
+
+          <div class="campo-form">
+            <label for="tel-contacto">Número de Telefono:</label>
+            <input
+              id="tel-contacto"
+              type="tel"
+              name="telefono"
+              placeholder="Ej. 11234567890"
+              required
+              inputmode="numeric"
+              pattern="[0-9]+"
+            />
+          </div>
+
+          <div class="campo-form">
+            <label for="motivo-contacto">Motivo de contacto:</label>
+            <select id="motivo-contacto" name="motivo" required>
+              <option value="" selected disabled>Elegi un motivo</option>
+              <option value="general">Consulta general / Horarios</option>
+              <option value="promos">
+                Promos y menú (Mediodia / 2x1 Nocturno)
+              </option>
+              <option value="grupos">Pedidos grandes o para grupos</option>
+              <option value="eventos">Eventos o propuestas comerciales</option>
+              <option value="otro">Otro motivo</option>
+            </select>
+          </div>
+
+          <div class="campo-form">
+            <label for="mensaje-contacto">Tu mensaje:</label>
+            <textarea
+              id="mensaje-contacto"
+              name="mensaje-contacto"
+              rows="4"
+              placeholder="Contanos en qué te podemos ayudar, horarios o consultas..."
+              required
+              minlength="20"
+            ></textarea>
+          </div>
+
+          <button class="boton-enviar" type="submit">Enviar</button>
+        </form>
+      </section>
+    </main>
+
+    <footer>
+      <p>Nuestras Redes Sociales.</p>
+      <ul>
+        <li>
+          <a target="_blank" href="https://www.instagram.com" class="link-red">
+            <img
+              src="../assets/icons/logo-instagram.png"
+              alt="Logo-Instagram"
+              class="logo-redes"
+            />
+          </a>
+        </li>
+        <li>
+          <a target="_blank" href="https://www.tiktok.com/es/" class="link-red">
+            <img
+              src="../assets/icons/logo-tiktok.png"
+              alt="Logo-TikTok"
+              class="logo-redes"
+            />
+          </a>
+        </li>
+        <li>
+          <a target="_blank" href="https://web.whatsapp.com" class="link-red">
+            <img
+              src="../assets/icons/logo-whatsapp.png"
+              alt="Logo-Whatsapp"
+              class="logo-redes"
+            />
+          </a>
+        </li>
+      </ul>
+
+      <p>© Copyright 2026 Panko. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Panko</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../styles/style.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar navbar-expand-lg navbar-panko">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="../index.html">
+            <img
+              src="../assets/icons/panko-icon2.png"
+              alt="Logo-Panko"
+              class="logo-panko"
+            />
+          </a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#menuPanko"
+            aria-controls="menuPanko"
+            aria-expanded="false"
+            aria-label="Abrir navegación"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse justify-content-end" id="menuPanko">
+            <ul class="navbar-nav gap-2">
+              <li class="nav-item">
+                <a class="nav-link nav-bar1" href="../index.html">Inicio</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link nav-bar1 active" aria-current="page" href="#"
+                  >Menú</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link nav-bar1" href="./nosotros.html"
+                  >Sobre Nosotros</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link nav-bar1" href="./opiniones.html">Reseñas</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link nav-bar1" href="./contacto.html">Contacto</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="main-menu">
+      <div class="principio-menu">
+        <h1 class="titulo">Nuestro Menú</h1>
+        <p>
+          Hechos al momento con pan artesanal esponjoso, salchichas de primera
+          selección y salsas propias. Elegí tu favorito o armalo a tu manera.
+        </p>
+      </div>
+
+      <section class="promo-madrugada sec-madrugada">
+        <h2>Promo de madrugada</h2>
+        <figure class="banner-promo">
+          <img
+            src="../assets/img/img-2x1.jpg"
+            alt="Promocion 2x1 nocturno"
+            class="img-promo"
+          />
+          <figcaption>
+            2x1 todos los días de 00:00 a 06:00 — Para cortar la noche con todo.
+          </figcaption>
+        </figure>
+
+        <div class="info-promo">
+          <h3>¿Cómo funciona el 2x1?</h3>
+          <p>
+            Válido desde las 00:00 hasta las 06:00 en panchos clásicos y
+            especiales seleccionados. Pedís dos y pagás uno (aplica al de menor
+            o igual valor).
+          </p>
+        </div>
+      </section>
+
+      <section class="sec-carta">
+        <div
+          id="carouselPankoMenu"
+          class="carousel slide galeria-panko"
+          data-bs-ride="carousel"
+        >
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <img
+                src="../assets/img/carta/pancho-clasico.jpg"
+                class="d-block w-100"
+                alt="Pancho-Clasico"
+              />
+            </div>
+            <div class="carousel-item">
+              <img
+                src="../assets/img/carta/pancho-crunchy-bacon.jpg"
+                class="d-block w-100"
+                alt="Pancho-CrunchyBacon"
+              />
+            </div>
+            <div class="carousel-item">
+              <img
+                src="../assets/img/carta/pancho-el-porteno.jpg"
+                class="d-block w-100"
+                alt="Pancho-Porteno"
+              />
+            </div>
+            <div class="carousel-item">
+              <img
+                src="../assets/img/carta/pancho-green-dog.jpg"
+                class="d-block w-100"
+                alt="Pancho-GreenDog"
+              />
+            </div>
+          </div>
+          <button
+            class="carousel-control-prev"
+            type="button"
+            data-bs-target="#carouselPankoMenu"
+            data-bs-slide="prev"
+          >
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Anterior</span>
+          </button>
+          <button
+            class="carousel-control-next"
+            type="button"
+            data-bs-target="#carouselPankoMenu"
+            data-bs-slide="next"
+          >
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Siguiente</span>
+          </button>
+        </div>
+
+        <p class="panchos-menu">1. El Panko Clásico.</p>
+
+        <figure class="item-carta">
+          <img
+            src="../assets/img/carta/pancho-clasico.jpg"
+            alt="Pancho-Clasico"
+            class="img-carta"
+          />
+          <figcaption class="desc-pancho">
+            Ingredientes: Pan casero de papa, salchicha alemana a la parrilla,
+            lluvia de papas pay, mostaza dulce y ketchup casero.
+          </figcaption>
+        </figure>
+
+        <p class="panchos-menu">2. El Crunchy Bacon.</p>
+
+        <figure class="item-carta">
+          <img
+            src="../assets/img/carta/pancho-crunchy-bacon.jpg"
+            alt="Pancho-CrunchyBacon"
+            class="img-carta"
+          />
+          <figcaption class="desc-pancho">
+            Ingredientes: Pan de sésamo, salchicha con queso cheddar derretido,
+            trozos de panceta bien crocante y salsa barbacoa ahumada.
+          </figcaption>
+        </figure>
+
+        <p class="panchos-menu">3. El Porteño.</p>
+
+        <figure class="item-carta">
+          <img
+            src="../assets/img/carta/pancho-el-porteno.jpg"
+            alt="Pancho-Porteno"
+            class="img-carta"
+          />
+          <figcaption class="desc-pancho">
+            Ingredientes: Pan criollo, salchicha ahumada, salsa criolla fresca
+            (morrón, cebolla y tomate) y un toque de chimichurri especial.
+          </figcaption>
+        </figure>
+
+        <p class="panchos-menu">4. Green Dog (Opción veggie)</p>
+
+        <figure class="item-carta">
+          <img
+            src="../assets/img/carta/pancho-green-dog.jpg"
+            alt="Pancho-GreenDog"
+            class="img-carta"
+          />
+          <figcaption class="desc-pancho">
+            Ingredientes: Pan vegano suave, salchicha a base de plantas (o queso
+            halloumi a la chapa), palta pisada, lluvia de sésamo tostado y
+            mayonesa de ajo.
+          </figcaption>
+        </figure>
+      </section>
+
+      <section class="promo-mediodia-cierre sec-mediodia">
+        <h2>¿Cortás al mediodía?</h2>
+
+        <figure class="item-carta">
+          <img
+            src="../assets/img/img-promo-mediodia.jpg"
+            class="img-promo"
+            alt="Promocion mediodia"
+          />
+          <figcaption class="desc-pancho">
+            PROMO MEDIODÍA: ¡Llevate el combo completo por el precio de tu
+            pancho individual!
+          </figcaption>
+        </figure>
+      </section>
+    </main>
+
+    <footer>
+      <p>Nuestras Redes Sociales.</p>
+      <ul>
+        <li>
+          <a target="_blank" href="https://www.instagram.com" class="link-red">
+            <img
+              src="../assets/icons/logo-instagram.png"
+              alt="Logo-Instagram"
+              class="logo-redes"
+            />
+          </a>
+        </li>
+        <li>
+          <a target="_blank" href="https://www.tiktok.com/es/" class="link-red">
+            <img
+              src="../assets/icons/logo-tiktok.png"
+              alt="Logo-TikTok"
+              class="logo-redes"
+            />
+          </a>
+        </li>
+        <li>
+          <a target="_blank" href="https://web.whatsapp.com" class="link-red">
+            <img
+              src="../assets/icons/logo-whatsapp.png"
+              alt="Logo-Whatsapp"
+              class="logo-redes"
+            />
+          </a>
+        </li>
+      </ul>
+
+      <p>© Copyright 2026 Panko. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Panko</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles/style.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar navbar-expand-lg navbar-panko">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="#">
+            <img
+              src="./assets/icons/panko-icon2.png"
+              alt="Logo-Panko"
+              class="logo-panko"
+            />
+          </a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#menuPanko"
+            aria-controls="menuPanko"
+            aria-expanded="false"
+            aria-label="Abrir navegación"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse justify-content-end" id="menuPanko">
+            <ul class="navbar-nav gap-2">
+              <li class="nav-item">
+                <a class="nav-link nav-bar1 active" aria-current="page" href="#"
+                  >Inicio</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link nav-bar1" href="./pages/menu.html">Menú</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link nav-bar1" href="./pages/nosotros.html"
+                  >Nosotros</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link nav-bar1" href="./pages/opiniones.html"
+                  >Reseñas</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link nav-bar1" href="./pages/contacto.html"
+                  >Contacto</a
+                >
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main class="main-index">
+      <h1 class="titulo">No son simples panchos, es Panko</h1>
+
+      <section class="sec-local">
+        <p>
+          Panchos con onda, salchichas de primera calidad y las mejores
+          combinaciones. Vení a probar el verdadero sabor callejero.
+        </p>
+        <figure>
+          <img
+            src="./assets/img/img-index.jpg"
+            alt="Imagen del Local"
+            class="img-local"
+          />
+          <figcaption class="caption-local">
+            Bienvenidos a Panko, el rincón donde los clásicos se transforman en
+            experiencias. Ubicados en el corazón del movimiento, nuestro puesto
+            es mucho más que un lugar para comer al paso; es el punto de
+            encuentro obligado para los amantes del buen sabor y la energía de
+            la calle. Como podés ver en esta postal nocturna, nuestro equipo
+            trabaja con pasión para entregarte los mejores panchos con carácter:
+            salchichas de primera selección, panes artesanales que se deshacen
+            en la boca y una variedad de salsas exclusivas (desde nuestro
+            clásico alioli hasta el cheddar fundido y el crocante de la cebolla
+            frita) que elevan cada bocado. Ya sea para cortar la semana,
+            arrancar la noche con amigos o resolver la cena con algo que nunca
+            falla, en Panko te esperamos con la parrilla encendida, buena música
+            y la mejor onda para que vivas el verdadero espíritu de la comida
+            urbana.
+          </figcaption>
+        </figure>
+
+        <div
+          id="carouselPankoIndex"
+          class="carousel slide galeria-panko"
+          data-bs-ride="carousel"
+        >
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <img
+                src="./assets/img/carta/pancho-clasico.jpg"
+                class="d-block w-100"
+                alt="El Panko Clásico"
+              />
+            </div>
+            <div class="carousel-item">
+              <img
+                src="./assets/img/carta/pancho-crunchy-bacon.jpg"
+                class="d-block w-100"
+                alt="El Crunchy Bacon"
+              />
+            </div>
+            <div class="carousel-item">
+              <img
+                src="./assets/img/carta/pancho-el-porteno.jpg"
+                class="d-block w-100"
+                alt="El Porteño"
+              />
+            </div>
+          </div>
+          <button
+            class="carousel-control-prev"
+            type="button"
+            data-bs-target="#carouselPankoIndex"
+            data-bs-slide="prev"
+          >
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Anterior</span>
+          </button>
+          <button
+            class="carousel-control-next"
+            type="button"
+            data-bs-target="#carouselPankoIndex"
+            data-bs-slide="next"
+          >
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Siguiente</span>
+          </button>
+        </div>
+      </section>
+
+      <section class="sec-cierre">
+        <h2>¿Sale un Panko hoy?</h2>
+        <p>
+          Mirá todas las combinaciones o pasá directo por el puesto y armá tu
+          pedido al toque.
+        </p>
+        <div class="color-boton-cierre">
+          <a href="./pages/menu.html" class="boton-cierre">Ir al menú</a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p class="footer-redes">Nuestras Redes Sociales.</p>
+      <ul>
+        <li>
+          <a target="_blank" href="https://www.instagram.com" class="link-red">
+            <img
+              src="./assets/icons/logo-instagram.png"
+              alt="Logo-Instagram"
+              class="logo-redes"
+            />
+          </a>
+        </li>
+        <li>
+          <a target="_blank" href="https://www.tiktok.com/es/" class="link-red">
+            <img
+              src="./assets/icons/logo-tiktok.png"
+              alt="Logo-TikTok"
+              class="logo-redes"
+            />
+          </a>
+        </li>
+        <li>
+          <a target="_blank" href="https://web.whatsapp.com" class="link-red">
+            <img
+              src="./assets/icons/logo-whatsapp.png"
+              alt="Logo-Whatsapp"
+              class="logo-redes"
+            />
+          </a>
+        </li>
+      </ul>
+      <p class="copyright">
+        © Copyright 2026 Panko. Todos los derechos reservados.
+      </p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
